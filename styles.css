@@ -175,8 +175,13 @@ section.section.alt { background: var(--white); border-top: 1px solid var(--bord
   background: var(--yellow);
   border-radius: 10px;
   display: flex; align-items: center; justify-content: center;
-  font-size: 22px;
+  color: var(--ink);
   margin-bottom: 16px;
+}
+.feature .icon svg {
+  width: 24px;
+  height: 24px;
+  display: block;
 }
 .feature h3 {
   font-size: 18px; font-weight: 700; margin-bottom: 6px; letter-spacing: -0.01em;
